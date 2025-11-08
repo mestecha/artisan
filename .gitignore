@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Outputs
+outputs/*
+!outputs/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Docker
+docker-compose.override.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+

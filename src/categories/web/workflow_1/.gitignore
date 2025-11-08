@@ -1,0 +1,5 @@
+# Ignore generated outputs
+outputs/
+*.pyc
+__pycache__/
+

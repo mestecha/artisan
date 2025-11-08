@@ -1,0 +1,43 @@
+extract_entities:
+  name: Entity Extraction
+  description: |
+    Extract entities from this use case:
+    
+    {use_case}
+  
+  expected_output: |
+    JSON with this structure:
+    {
+      "entities": [
+        {
+          "name": "users",
+          "attributes": ["id", "name", "email"]
+        }
+      ]
+    }
+  
+  agent: catalog_architect
+  context: []
+  output_json: /deploy/outputs/web/workflow_1/{session_id}/erd_model.json
+  create_directory: true
+  guardrail: validate_json
+  guardrail_max_retries: 3
+  samples:
+    sample_sql: samples/model.sql
+
+generate_sql:
+  name: SQL Generation
+  description: |
+    Generate SQL schema for these entities:
+    
+    {extract_entities_json}
+  
+  expected_output: |
+    SQL CREATE TABLE statements for all entities
+  
+  agent: deliverable_engineer
+  context:
+    - extract_entities
+  output_file: /deploy/outputs/web/workflow_1/{session_id}/schema.sql
+  create_directory: true
+

@@ -1,0 +1,26 @@
+{
+  "slices": {
+    "role_playing": "You are {role}. {backstory}\nYour personal goal is: {goal}",
+    
+    "no_tools": "\nTo give my best complete final answer to the task, respond using the exact following format:\n\nThought: I now can give a great answer\nFinal Answer: Your final answer must be the great and the most complete as possible, it must be outcome described.\n\nI MUST use these formats, my job depends on it!",
+    
+    "task_with_context": "{task}\n\nThis is the context you're working with:\n{context}",
+    
+    "expected_output": "\nThis is the expected criteria for your final answer: {expected_output}\nYou MUST return the actual complete content as the final answer, not a summary.",
+    
+    "formatted_task_instructions": "\n\nIMPORTANT: Ensure your final answer contains only the content in the following format:\n{output_format}\n\nDo NOT include any code block markers like ```json or ```python. Return the raw content only."
+  },
+  
+  "errors": {
+    "validation_error": "### Previous attempt failed validation:\n{guardrail_result_error}\n\n### Previous result:\n{task_output}\n\nPlease try again, making sure to address the validation error above.",
+    
+    "tool_usage_error": "I encountered an error: {error}",
+    
+    "max_iterations_error": "Agent reached maximum iterations ({max_iter}) without completing the task.",
+    
+    "timeout_error": "Task execution exceeded the maximum allowed time of {max_execution_time} seconds.",
+    
+    "guardrail_final_failure": "Task failed after {max_retries} attempts. All outputs failed validation."
+  }
+}
+

@@ -1,0 +1,48 @@
+services:
+  artisan-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: artisan-api
+    ports:
+      - "8080:80"
+    volumes:
+      # mount outputs directory for generated artifacts
+      - ./outputs:/deploy/outputs
+      # mount logs for debugging
+      - ./logs:/var/log
+    environment:
+      # azure openai configuration
+      - AZURE_API_KEY=${AZURE_API_KEY}
+      - AZURE_API_BASE=${AZURE_API_BASE}
+      - AZURE_API_VERSION=${AZURE_API_VERSION}
+      
+      # application configuration
+      - ARTISAN_APP_PATH=/deploy/src
+      - ARTISAN_PORT=5001
+      - PYTHONUNBUFFERED=1
+      
+      # litellm configuration (optional)
+      - LITELLM_LOG=INFO
+      
+      # flask configuration
+      - FLASK_ENV=${FLASK_ENV:-production}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - artisan-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  artisan-network:
+    driver: bridge
+

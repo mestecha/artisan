@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mga>
+	<MODELO comentario="Descriptivo del modelo." nombre="Creado por 'auto-destripador'." prefijo="paf">
+	<CAMPOS>
+		<CAM nombre="id_application" descripcion="id_application" descripcionCorta="id_application" longitud="50" tipo="CHAR" />
+		<CAM nombre="name" descripcion="name" descripcionCorta="name" longitud="256" tipo="CHAR" />
+		<CAM nombre="states" descripcion="states" descripcionCorta="states" longitud="100" tipo="CHAR" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="id_application" descripcion="id_application" descripcionCorta="id_application" longitud="50" tipo="CHAR" />
+		<CAM nombre="ap_name" descripcion="ap_name" descripcionCorta="ap_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="ap_states" descripcion="ap_states" descripcionCorta="ap_states" longitud="100" tipo="CHAR" />
+		<CAM nombre="id_user" descripcion="id_user" descripcionCorta="id_user" longitud="50" tipo="CHAR" />
+		<CAM nombre="us_name" descripcion="us_name" descripcionCorta="us_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="id_method" descripcion="id_method" descripcionCorta="id_method" longitud="50" tipo="CHAR" />
+		<CAM nombre="lm_name" descripcion="lm_name" descripcionCorta="lm_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="current_state" descripcion="current_state" descripcionCorta="current_state" longitud="20" tipo="CHAR" />
+		<CAM nombre="current_state_EXTRA" descripcion="current_state_EXTRA" descripcionCorta="current_state_EXTRA" longitud="256" tipo="CHAR" />
+		<CAM nombre="remote_user" descripcion="remote_user" descripcionCorta="remote_user" longitud="50" tipo="CHAR" />
+		<CAM nombre="remote_password" descripcion="remote_password" descripcionCorta="remote_password" longitud="50" tipo="CHAR" />
+		<CAM nombre="remote_url_token" descripcion="remote_url_token" descripcionCorta="remote_url_token" longitud="256" tipo="CHAR" />
+		<CAM nombre="remote_url" descripcion="remote_url" descripcionCorta="remote_url" longitud="256" tipo="CHAR" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="id_binario" descripcion="id_binario" descripcionCorta="id_binario" longitud="20" tipo="CHAR" />
+		<CAM nombre="created" descripcion="created" descripcionCorta="created" longitud="50" tipo="CHAR" />
+		<CAM nombre="exported" descripcion="exported" descripcionCorta="exported" longitud="50" tipo="CHAR" />
+		<CAM nombre="name" descripcion="name" descripcionCorta="name" longitud="100" tipo="CHAR" />
+		<CAM nombre="domain" descripcion="domain" descripcionCorta="domain" longitud="50" tipo="CHAR" />
+		<CAM nombre="id_propietario" descripcion="id_propietario" descripcionCorta="id_propietario" longitud="50" tipo="CHAR" />
+		<CAM nombre="mime_type_prefix" descripcion="mime_type_prefix" descripcionCorta="mime_type_prefix" longitud="100" tipo="CHAR" />
+		<CAM nombre="base64" descripcion="base64" descripcionCorta="base64" longitud="100" tipo="CHAR" />
+		<CAM nombre="isBorrado" descripcion="isBorrado" descripcionCorta="isBorrado" longitud="1" tipo="CHAR" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="id_invitacion" descripcion="id_invitacion" descripcionCorta="id_invitacion" longitud="50" tipo="CHAR" />
+		<CAM nombre="isInactiva" descripcion="isInactiva" descripcionCorta="isInactiva" longitud="1" tipo="CHAR" />
+		<CAM nombre="status" descripcion="status" descripcionCorta="status" longitud="20" tipo="CHAR" />
+		<CAM nombre="creado" descripcion="creado" descripcionCorta="creado" longitud="20" tipo="CHAR" />
+		<CAM nombre="emitido" descripcion="emitido" descripcionCorta="emitido" longitud="20" tipo="CHAR" />
+		<CAM nombre="revisado" descripcion="revisado" descripcionCorta="revisado" longitud="20" tipo="CHAR" />
+		<CAM nombre="publicado" descripcion="publicado" descripcionCorta="publicado" longitud="20" tipo="CHAR" />
+		<CAM nombre="kunnr" descripcion="kunnr" descripcionCorta="kunnr" longitud="20" tipo="CHAR" />
+		<CAM nombre="name" descripcion="name" descripcionCorta="name" longitud="256" tipo="CHAR" />
+		<CAM nombre="email" descripcion="email" descripcionCorta="email" longitud="50" tipo="CHAR" />
+		<CAM nombre="id_application" descripcion="id_application" descripcionCorta="id_application" longitud="50" tipo="CHAR" />
+		<CAM nombre="ap_name" descripcion="ap_name" descripcionCorta="ap_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="id_user" descripcion="id_user" descripcionCorta="id_user" longitud="50" tipo="CHAR" />
+		<CAM nombre="us_name" descripcion="us_name" descripcionCorta="us_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="hash" descripcion="hash" descripcionCorta="hash" longitud="50" tipo="CHAR" />
+		<CAM nombre="pin" descripcion="pin" descripcionCorta="pin" longitud="20" tipo="CHAR" />
+		<CAM nombre="data1" descripcion="data1" descripcionCorta="data1" longitud="100" tipo="CHAR" />
+		<CAM nombre="data2" descripcion="data2" descripcionCorta="data2" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="linea" descripcion="linea" descripcionCorta="linea" longitud="20" tipo="NUM" />
+		<CAM nombre="fechaHora" descripcion="fechaHora" descripcionCorta="fechaHora" longitud="20" tipo="CHAR" />
+		<CAM nombre="origen" descripcion="origen" descripcionCorta="origen" longitud="256" tipo="CHAR" />
+		<CAM nombre="texto_1" descripcion="texto_1" descripcionCorta="texto_1" longitud="100" tipo="CHAR" />
+		<CAM nombre="texto_2" descripcion="texto_2" descripcionCorta="texto_2" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="id_method" descripcion="id_method" descripcionCorta="id_method" longitud="50" tipo="CHAR" />
+		<CAM nombre="name" descripcion="name" descripcionCorta="name" longitud="256" tipo="CHAR" />
+
+		<CAM nombre="id_notificacion" descripcion="id_notificacion" descripcionCorta="id_notificacion" longitud="50" tipo="CHAR" />
+		<CAM nombre="crt_date" descripcion="crt_date" descripcionCorta="crt_date" longitud="20" tipo="CHAR" />
+		<CAM nombre="id_user" descripcion="id_user" descripcionCorta="id_user" longitud="50" tipo="CHAR" />
+		<CAM nombre="us_name" descripcion="us_name" descripcionCorta="us_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="us_id_role" descripcion="us_id_role" descripcionCorta="us_id_role" longitud="50" tipo="CHAR" />
+		<CAM nombre="isPendiente" descripcion="isPendiente" descripcionCorta="isPendiente" longitud="1" tipo="CHAR" />
+		<CAM nombre="texto" descripcion="texto" descripcionCorta="texto" longitud="100" tipo="CHAR" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="pa_group_id" descripcion="pa_group_id" descripcionCorta="pa_group_id" longitud="50" tipo="CHAR" />
+		<CAM nombre="pa_id" descripcion="pa_id" descripcionCorta="pa_id" longitud="50" tipo="CHAR" />
+		<CAM nombre="value" descripcion="value" descripcionCorta="value" longitud="100" tipo="CHAR" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="id_user" descripcion="id_user" descripcionCorta="id_user" longitud="50" tipo="CHAR" />
+		<CAM nombre="us_name" descripcion="us_name" descripcionCorta="us_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="id_binario" descripcion="id_binario" descripcionCorta="id_binario" longitud="20" tipo="CHAR" />
+		<CAM nombre="bi_name" descripcion="bi_name" descripcionCorta="bi_name" longitud="100" tipo="CHAR" />
+		<CAM nombre="date_first" descripcion="date_first" descripcionCorta="date_first" longitud="20" tipo="CHAR" />
+		<CAM nombre="date_last" descripcion="date_last" descripcionCorta="date_last" longitud="20" tipo="CHAR" />
+		<CAM nombre="count_max" descripcion="count_max" descripcionCorta="count_max" longitud="20" tipo="NUM" />
+		<CAM nombre="count" descripcion="count" descripcionCorta="count" longitud="20" tipo="NUM" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="id_role" descripcion="id_role" descripcionCorta="id_role" longitud="50" tipo="CHAR" />
+		<CAM nombre="name" descripcion="name" descripcionCorta="name" longitud="200" tipo="CHAR" />
+		<CAM nombre="crt_date" descripcion="crt_date" descripcionCorta="crt_date" longitud="20" tipo="CHAR" />
+		<CAM nombre="is_admin" descripcion="is_admin" descripcionCorta="is_admin" longitud="1" tipo="CHAR" />
+		<CAM nombre="is_service" descripcion="is_service" descripcionCorta="is_service" longitud="1" tipo="CHAR" />
+		<CAM nombre="is_limited" descripcion="is_limited" descripcionCorta="is_limited" longitud="1" tipo="CHAR" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+		<CAM nombre="id_user" descripcion="id_user" descripcionCorta="id_user" longitud="50" tipo="CHAR" />
+		<CAM nombre="ref_id_user" descripcion="ref_id_user" descripcionCorta="ref_id_user" longitud="50" tipo="CHAR" />
+		<CAM nombre="us_ref_name" descripcion="us_ref_name" descripcionCorta="us_ref_name" longitud="256" tipo="CHAR" />
+		<CAM nombre="id_role" descripcion="id_role" descripcionCorta="id_role" longitud="50" tipo="CHAR" />
+		<CAM nombre="ro_name" descripcion="ro_name" descripcionCorta="ro_name" longitud="200" tipo="CHAR" />
+		<CAM nombre="ro_is_admin" descripcion="ro_is_admin" descripcionCorta="ro_is_admin" longitud="1" tipo="CHAR" />
+		<CAM nombre="ro_is_service" descripcion="ro_is_service" descripcionCorta="ro_is_service" longitud="1" tipo="CHAR" />
+		<CAM nombre="ro_is_limited" descripcion="ro_is_limited" descripcionCorta="ro_is_limited" longitud="1" tipo="CHAR" />
+		<CAM nombre="ro_crt_date" descripcion="ro_crt_date" descripcionCorta="ro_crt_date" longitud="20" tipo="CHAR" />
+		<CAM nombre="name" descripcion="name" descripcionCorta="name" longitud="256" tipo="CHAR" />
+		<CAM nombre="email" descripcion="email" descripcionCorta="email" longitud="256" tipo="CHAR" />
+		<CAM nombre="password" descripcion="password" descripcionCorta="password" longitud="256" tipo="CHAR" />
+		<CAM nombre="isLegalAccepted" descripcion="isLegalAccepted" descripcionCorta="isLegalAccepted" longitud="1" tipo="CHAR" />
+		<CAM nombre="crt_date" descripcion="crt_date" descripcionCorta="crt_date" longitud="20" tipo="CHAR" />
+		<CAM nombre="json" descripcion="json" descripcionCorta="json" longitud="100" tipo="CHAR" />
+
+	</CAMPOS>
+	<ENTIDADES>
+	<!-- AP applications -->
+	<ENT nombre="applications" descripcion="applications" prefijo="ap">
+		<FMT archivo="t_ap_applications" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_application" />
+			<CAM nombre="name" />
+			<CAM nombre="states" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_ap_applications" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_application" />
+			<CAM nombre="name" />
+			<CAM nombre="states" />
+			<CAM nombre="json" />
+			<KEY nombre="id_application" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_ap_rtv_applications" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_application" />
+			<CAM nombre="name" />
+			<CAM nombre="states" />
+			<CAM nombre="json" />
+			<KEY nombre="id_application" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- APUS applicationsusers -->
+	<ENT nombre="applicationsusers" descripcion="applicationsusers" prefijo="apus">
+		<FMT archivo="t_apus_applicationsusers" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_application" />
+			<CAM nombre="id_user" />
+			<CAM nombre="id_method" />
+			<CAM nombre="current_state" />
+			<CAM nombre="current_state_EXTRA" />
+			<CAM nombre="remote_user" />
+			<CAM nombre="remote_password" />
+			<CAM nombre="remote_url_token" />
+			<CAM nombre="remote_url" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_apus_applicationsusers" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_application" />
+			<CAM nombre="id_user" />
+			<CAM nombre="id_method" />
+			<CAM nombre="current_state" />
+			<CAM nombre="current_state_EXTRA" />
+			<CAM nombre="remote_user" />
+			<CAM nombre="remote_password" />
+			<CAM nombre="remote_url_token" />
+			<CAM nombre="remote_url" />
+			<CAM nombre="json" />
+			<KEY nombre="id_application" orden="ASC" secuencia="2" />
+			<KEY nombre="id_user" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_apus_rtv_applicationsusers" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_application" />
+			<CAM nombre="ap_name" />
+			<CAM nombre="ap_states" />
+			<CAM nombre="id_user" />
+			<CAM nombre="us_name" />
+			<CAM nombre="id_method" />
+			<CAM nombre="lm_name" />
+			<CAM nombre="current_state" />
+			<CAM nombre="current_state_EXTRA" />
+			<CAM nombre="remote_user" />
+			<CAM nombre="remote_password" />
+			<CAM nombre="remote_url_token" />
+			<CAM nombre="remote_url" />
+			<CAM nombre="json" />
+			<KEY nombre="id_application" orden="ASC" secuencia="2" />
+			<KEY nombre="id_user" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- BI binarios -->
+	<ENT nombre="binarios" descripcion="binarios" prefijo="bi">
+		<FMT archivo="t_bi_binarios" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_binario" />
+			<CAM nombre="created" />
+			<CAM nombre="exported" />
+			<CAM nombre="name" />
+			<CAM nombre="domain" />
+			<CAM nombre="id_propietario" />
+			<CAM nombre="mime_type_prefix" />
+			<CAM nombre="base64" />
+			<CAM nombre="isBorrado" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_bi_binarios" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_binario" />
+			<CAM nombre="created" />
+			<CAM nombre="exported" />
+			<CAM nombre="name" />
+			<CAM nombre="domain" />
+			<CAM nombre="id_propietario" />
+			<CAM nombre="mime_type_prefix" />
+			<CAM nombre="base64" />
+			<CAM nombre="isBorrado" />
+			<CAM nombre="json" />
+			<KEY nombre="id_binario" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_bi_rtv_binarios" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_binario" />
+			<CAM nombre="created" />
+			<CAM nombre="exported" />
+			<CAM nombre="name" />
+			<CAM nombre="domain" />
+			<CAM nombre="id_propietario" />
+			<CAM nombre="mime_type_prefix" />
+			<CAM nombre="base64" />
+			<CAM nombre="isBorrado" />
+			<CAM nombre="json" />
+			<KEY nombre="id_binario" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- IN invitaciones -->
+	<ENT nombre="invitaciones" descripcion="invitaciones" prefijo="in">
+		<FMT archivo="t_in_invitaciones" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_invitacion" />
+			<CAM nombre="isInactiva" />
+			<CAM nombre="status" />
+			<CAM nombre="creado" />
+			<CAM nombre="emitido" />
+			<CAM nombre="revisado" />
+			<CAM nombre="publicado" />
+			<CAM nombre="kunnr" />
+			<CAM nombre="name" />
+			<CAM nombre="email" />
+			<CAM nombre="id_application" />
+			<CAM nombre="id_user" />
+			<CAM nombre="hash" />
+			<CAM nombre="pin" />
+			<CAM nombre="data1" />
+			<CAM nombre="data2" />
+		</FMT>
+		<FMT archivo="t_in_invitaciones" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_invitacion" />
+			<CAM nombre="isInactiva" />
+			<CAM nombre="status" />
+			<CAM nombre="creado" />
+			<CAM nombre="emitido" />
+			<CAM nombre="revisado" />
+			<CAM nombre="publicado" />
+			<CAM nombre="kunnr" />
+			<CAM nombre="name" />
+			<CAM nombre="email" />
+			<CAM nombre="id_application" />
+			<CAM nombre="id_user" />
+			<CAM nombre="hash" />
+			<CAM nombre="pin" />
+			<CAM nombre="data1" />
+			<CAM nombre="data2" />
+			<KEY nombre="id_invitacion" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_in_rtv_invitaciones" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_invitacion" />
+			<CAM nombre="isInactiva" />
+			<CAM nombre="status" />
+			<CAM nombre="creado" />
+			<CAM nombre="emitido" />
+			<CAM nombre="revisado" />
+			<CAM nombre="publicado" />
+			<CAM nombre="kunnr" />
+			<CAM nombre="name" />
+			<CAM nombre="email" />
+			<CAM nombre="id_application" />
+			<CAM nombre="ap_name" />
+			<CAM nombre="id_user" />
+			<CAM nombre="us_name" />
+			<CAM nombre="hash" />
+			<CAM nombre="pin" />
+			<CAM nombre="data1" />
+			<CAM nombre="data2" />
+			<KEY nombre="id_invitacion" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- LG log -->
+	<ENT nombre="log" descripcion="log" prefijo="lg">
+		<FMT archivo="t_lg_log" nombre="Fisico" tipo="PHY">
+			<CAM nombre="linea" />
+			<CAM nombre="fechaHora" />
+			<CAM nombre="origen" />
+			<CAM nombre="texto_1" />
+			<CAM nombre="texto_2" />
+		</FMT>
+		<FMT archivo="t_lg_log" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="linea" />
+			<CAM nombre="fechaHora" />
+			<CAM nombre="origen" />
+			<CAM nombre="texto_1" />
+			<CAM nombre="texto_2" />
+			<KEY nombre="linea" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_lg_rtv_log" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="linea" />
+			<CAM nombre="fechaHora" />
+			<CAM nombre="origen" />
+			<CAM nombre="texto_1" />
+			<CAM nombre="texto_2" />
+			<KEY nombre="linea" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- LM loginmethods -->
+	<ENT nombre="loginmethods" descripcion="loginmethods" prefijo="lm">
+		<FMT archivo="t_lm_loginmethods" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_method" />
+			<CAM nombre="name" />
+		</FMT>
+		<FMT archivo="t_lm_loginmethods" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_method" />
+			<CAM nombre="name" />
+			<KEY nombre="id_method" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_lm_rtv_loginmethods" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_method" />
+			<CAM nombre="name" />
+			<KEY nombre="id_method" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- NO notificaciones -->
+	<ENT nombre="notificaciones" descripcion="notificaciones" prefijo="no">
+		<FMT archivo="t_no_notificaciones" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_notificacion" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="id_user" />
+			<CAM nombre="isPendiente" />
+			<CAM nombre="texto" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_no_notificaciones" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_notificacion" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="id_user" />
+			<CAM nombre="isPendiente" />
+			<CAM nombre="texto" />
+			<CAM nombre="json" />
+			<KEY nombre="id_notificacion" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_no_rtv_notificaciones" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_notificacion" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="id_user" />
+			<CAM nombre="us_name" />
+			<CAM nombre="us_id_role" />
+			<CAM nombre="isPendiente" />
+			<CAM nombre="texto" />
+			<CAM nombre="json" />
+			<KEY nombre="id_notificacion" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- PA parameters -->
+	<ENT nombre="parameters" descripcion="parameters" prefijo="pa">
+		<FMT archivo="t_pa_parameters" nombre="Fisico" tipo="PHY">
+			<CAM nombre="pa_group_id" />
+			<CAM nombre="pa_id" />
+			<CAM nombre="value" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_pa_parameters" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="pa_group_id" />
+			<CAM nombre="pa_id" />
+			<CAM nombre="value" />
+			<CAM nombre="json" />
+			<KEY nombre="pa_group_id" orden="ASC" secuencia="1" />
+			<KEY nombre="pa_id" orden="ASC" secuencia="2" />
+		</FMT>
+		<FMT archivo="v_pa_rtv_parameters" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="pa_group_id" />
+			<CAM nombre="pa_id" />
+			<CAM nombre="value" />
+			<CAM nombre="json" />
+			<KEY nombre="pa_group_id" orden="ASC" secuencia="1" />
+			<KEY nombre="pa_id" orden="ASC" secuencia="2" />
+		</FMT>
+	</ENT>
+
+	<!-- PL postloginpopup -->
+	<ENT nombre="postloginpopup" descripcion="postloginpopup" prefijo="pl">
+		<FMT archivo="t_pl_postloginpopup" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_user" />
+			<CAM nombre="id_binario" />
+			<CAM nombre="date_first" />
+			<CAM nombre="date_last" />
+			<CAM nombre="count_max" />
+			<CAM nombre="count" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_pl_postloginpopup" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_user" />
+			<CAM nombre="id_binario" />
+			<CAM nombre="date_first" />
+			<CAM nombre="date_last" />
+			<CAM nombre="count_max" />
+			<CAM nombre="count" />
+			<CAM nombre="json" />
+			<KEY nombre="id_user" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_pl_rtv_postloginpopup" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_user" />
+			<CAM nombre="us_name" />
+			<CAM nombre="id_binario" />
+			<CAM nombre="bi_name" />
+			<CAM nombre="date_first" />
+			<CAM nombre="date_last" />
+			<CAM nombre="count_max" />
+			<CAM nombre="count" />
+			<CAM nombre="json" />
+			<KEY nombre="id_user" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- RO roles -->
+	<ENT nombre="roles" descripcion="roles" prefijo="ro">
+		<FMT archivo="t_ro_roles" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_role" />
+			<CAM nombre="name" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="is_admin" />
+			<CAM nombre="is_service" />
+			<CAM nombre="is_limited" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_ro_roles" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_role" />
+			<CAM nombre="name" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="is_admin" />
+			<CAM nombre="is_service" />
+			<CAM nombre="is_limited" />
+			<CAM nombre="json" />
+			<KEY nombre="id_role" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_ro_rtv_roles" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_role" />
+			<CAM nombre="name" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="is_admin" />
+			<CAM nombre="is_service" />
+			<CAM nombre="is_limited" />
+			<CAM nombre="json" />
+			<KEY nombre="id_role" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	<!-- US users -->
+	<ENT nombre="users" descripcion="users" prefijo="us">
+		<FMT archivo="t_us_users" nombre="Fisico" tipo="PHY">
+			<CAM nombre="id_user" />
+			<CAM nombre="ref_id_user" />
+			<CAM nombre="id_role" />
+			<CAM nombre="name" />
+			<CAM nombre="email" />
+			<CAM nombre="password" />
+			<CAM nombre="isLegalAccepted" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="json" />
+		</FMT>
+		<FMT archivo="t_us_users" nombre="Actualizacion" tipo="UPD">
+			<CAM nombre="id_user" />
+			<CAM nombre="ref_id_user" />
+			<CAM nombre="id_role" />
+			<CAM nombre="name" />
+			<CAM nombre="email" />
+			<CAM nombre="password" />
+			<CAM nombre="isLegalAccepted" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="json" />
+			<KEY nombre="id_user" orden="ASC" secuencia="1" />
+		</FMT>
+		<FMT archivo="v_us_rtv_users" nombre="Recuperacion" tipo="RTV">
+			<CAM nombre="id_user" />
+			<CAM nombre="ref_id_user" />
+			<CAM nombre="us_ref_name" />
+			<CAM nombre="id_role" />
+			<CAM nombre="ro_name" />
+			<CAM nombre="ro_is_admin" />
+			<CAM nombre="ro_is_service" />
+			<CAM nombre="ro_is_limited" />
+			<CAM nombre="ro_crt_date" />
+			<CAM nombre="name" />
+			<CAM nombre="email" />
+			<CAM nombre="password" />
+			<CAM nombre="isLegalAccepted" />
+			<CAM nombre="crt_date" />
+			<CAM nombre="json" />
+			<KEY nombre="id_user" orden="ASC" secuencia="1" />
+		</FMT>
+	</ENT>
+
+	</ENTIDADES>
+
+	</MODELO>
+</mga>

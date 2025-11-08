@@ -1,0 +1,21 @@
+{
+  "entities": [
+    {
+      "name": "users",
+      "attributes": [
+        "id",
+        "name",
+        "email"
+      ]
+    },
+    {
+      "name": "posts",
+      "attributes": [
+        "id",
+        "user_id",
+        "title",
+        "content"
+      ]
+    }
+  ]
+}
